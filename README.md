@@ -8,10 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.lesteban.dev/en"><strong>Website</strong></a> ·
-  <a href="https://www.linkedin.com/in/lestebanr/">LinkedIn</a> ·
-  <a href="https://twitter.com/LuisEstebanRC">X</a> ·
-  <a href="mailto:lesteban.dev@gmail.com">Email</a>
+  <a href="https://www.lesteban.dev/en"><picture><source media="(prefers-color-scheme: light)" srcset="assets/link-website-light.svg"><img src="assets/link-website-dark.svg" alt="Website" width="25%"></picture></a><a href="https://www.linkedin.com/in/lestebanr/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/link-linkedin-light.svg"><img src="assets/link-linkedin-dark.svg" alt="LinkedIn" width="25%"></picture></a><a href="https://twitter.com/LuisEstebanRC"><picture><source media="(prefers-color-scheme: light)" srcset="assets/link-x-light.svg"><img src="assets/link-x-dark.svg" alt="X" width="25%"></picture></a><a href="mailto:lesteban.dev@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/link-email-light.svg"><img src="assets/link-email-dark.svg" alt="Email" width="25%"></picture></a>
 </p>
 
 I build web products end to end. By day I'm a Product Engineer at [Aleluya](https://www.aleluya.com), a payroll and HR platform, where I own features from shaping the problem to measuring the result with users. After hours I build and launch my own products.
